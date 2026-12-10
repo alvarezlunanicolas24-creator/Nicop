@@ -19,8 +19,9 @@ p {
 }
 
 img {
-    float: left;
-    padding: 10px;
-    width: 220px;
-    height: 180px;
+  float: left;
+  padding: 10px;
+  width: 220px;
+  max-width: 100%;
+  height: auto;
 }
